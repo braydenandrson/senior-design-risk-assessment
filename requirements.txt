@@ -1,0 +1,6 @@
+Flask
+PyJWT
+werkzeug
+pymongo
+python-dotenv
+requests
