@@ -1,0 +1,3095 @@
+[
+    {
+        "section": "All ECE Required",
+        "core_classes": [
+            {
+                "class": "ECE 302",
+                "name": "Introduction to Electrical Engineering",
+                "prereq": [],
+                "coreq": ["M 408C"],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 306",
+                "name": "Introduction to Computing",
+                "prereq": [],
+                "coreq": ["M 408C"],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 319K",
+                "name": "Introduction to Embedded Systems",
+                "prereq": ["ECE 306"],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 411",
+                "name": "Circuit Theory",
+                "prereq": ["ECE 302", "PHY 303K", "PHY 105M"],
+                "coreq": ["M 427J", "PHY 303L", "PHY 105N"],
+                "credit_hours": 4,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 312",
+                "name": "Software Design & Implementation I",
+                "prereq": ["ECE 306", "ECE 319K"],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 313",
+                "name": "Linear Systems & Signals",
+                "prereq": ["ECE 302", "M 427J"],
+                "coreq": ["M 340L"],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 333T",
+                "name": "Engineering Communications",
+                "prereq": ["RHE 306", "ECE 319K"],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 351K",
+                "name": "Probability & Random Processes",
+                "prereq": ["M 427J"],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 364D",
+                "name": "Intro to Engineering Design",
+                "prereq": ["ECE 333T"],
+                "coreq": ["Advanced Tech Component Lab"],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": ["General"]
+            },
+            {
+                "class": "ECE 464K",
+                "name": "Senior Design Project",
+                "prereq": ["ECE 364D"],
+                "coreq": ["Advanced Tech Component Lab"],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": ["General"]
+            }
+        ],
+        "additional_electives": []
+    },
+
+    {
+        "section": "Communication, Signal Processing, Networks and Systems",
+        "core_classes": [
+            {
+                "class": "M 427L",
+                "name": "Advanced Calculus for Applications II",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "csns_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 351M",
+                "name": "Digital Signal Processing",
+                "prereq": [
+                    "ECE 313"
+                ],
+                "coreq": [
+                    "ECE 351K"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 325"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "csns_core",
+                    "csns_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 325",
+                "name": "Electromagnetic Engineering",
+                "prereq": [
+                    "ECE 411",
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "M 427L"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 351M"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "csns_core",
+                    "csns_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 362K",
+                "name": "Introduction to Automatic Control",
+                "prereq": [
+                    "ECE 313",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 371Q",
+                    "ECE 360K",
+                    "ECE 372N"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Energy Systems and Renewable Energy",
+                    "Software Engineering and Design",
+                    "csns_core",
+                    "csns_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 371Q",
+                "name": "Digital Image and Video Processing",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 362K",
+                    "ECE 360K",
+                    "ECE 372N"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Software Engineering and Design",
+                    "csns_core",
+                    "csns_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 360K",
+                "name": "Introduction to Digital Communications",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [
+                    "ECE 351M",
+                    "ECE 445S"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 362K",
+                    "ECE 371Q",
+                    "ECE 372N"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "csns_core",
+                    "csns_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 372N",
+                "name": "Telecommunication Networks",
+                "prereq": [
+                    "M 340L",
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 362K",
+                    "ECE 371Q",
+                    "ECE 360K"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "csns_core",
+                    "csns_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 445S",
+                "name": "Real-Time Digital Signal Processing Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K"
+                ],
+                "coreq": [
+                    "ECE 333T",
+                    "ECE 351K"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [
+                    "ECE 471C"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design",
+                    "csns_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 471C",
+                "name": "Wireless Communication Laboratory",
+                "prereq": [
+                    "ECE 445S",
+                    "ECE 351M",
+                    "ECE 360K"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [
+                    "ECE 445S"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "csns_core_lab"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 325K",
+                "name": "Antennas and Wireless Propagation",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 360C",
+                "name": "Algorithms",
+                "prereq": [
+                    "ECE 312",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 363M",
+                "name": "Microwave and Radio Frequency Engineering",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 371P/379K",
+                "name": "Introduction to Computer Vision",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems"
+                ]
+            },
+            {
+                "class": "ECE 374N",
+                "name": "Neural Engineering",
+                "prereq": [
+                    "ECE 351M",
+                    "ECE 445S",
+                    "ECE 460J",
+                    "ECE 461P"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Optical Communications",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 460J",
+                "name": "Data Science Laboratory",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461P",
+                "name": "Data Science Principles",
+                "prereq": [
+                    "ECE 422C",
+                    "ECE 360C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            }
+        ]
+    }
+    ,
+    {
+        "section": "Electronics and Integrated Circuits",
+        "core_classes": [
+            {
+                "class": "M 427L",
+                "name": "Advanced Calculus for Applications II",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "eic_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 325",
+                "name": "Electromagnetic Engineering",
+                "prereq": [
+                    "ECE 411",
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "M 427L"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "eic_core",
+                    "eic_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 339",
+                "name": "Solid-State Electronic Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 325"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "eic_core",
+                    "eic_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 438",
+                "name": "Fundamentals of Electronic Circuits I Laboratory",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "eic_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 316",
+                "name": "Digital Logic Design",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "eic_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 362M",
+                "name": "Power Electronics II",
+                "prereq": [
+                    "ECE 462L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy"
+                ]
+            },
+            {
+                "class": "ECE 363M",
+                "name": "Microwave and Radio Frequency Engineering",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "ASIC Design Lab I",
+                "prereq": [
+                    "ECE 460R"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "ASIC Design Lab II",
+                "prereq": [
+                    "ECE 379K ASIC Design Lab I"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Power Management Integrated Circuits",
+                "prereq": [
+                    "ECE 312 or ECE 313",
+                    "ECE 462L or ECE 338L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 438K",
+                "name": "Analog Electronics",
+                "prereq": [
+                    "ECE 438"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits"
+                ]
+            },
+            {
+                "class": "ECE 440",
+                "name": "Integrated Circuits Nanomanufacturing Techniques",
+                "prereq": [
+                    "M 427J",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 445L",
+                "name": "Embedded Systems Design Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K",
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits"
+                ]
+            },
+            {
+                "class": "ECE 445S",
+                "name": "Real-Time Digital Signal Processing Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K"
+                ],
+                "coreq": [
+                    "ECE 333T",
+                    "ECE 351K"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460M",
+                "name": "Digital Systems Design Using HDL",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 316",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460N",
+                "name": "Computer Architecture",
+                "prereq": [
+                    "ECE 306",
+                    "ECE 312",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits"
+                ]
+            },
+            {
+                "class": "ECE 460R",
+                "name": "Introduction to VLSI Design",
+                "prereq": [
+                    "ECE 316",
+                    "ECE 411"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Energy Systems and Renewable Energy",
+        "core_classes": [
+            {
+                "class": "M 427L",
+                "name": "Advanced Calculus for Applications II",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "esre_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 325",
+                "name": "Electromagnetic Engineering",
+                "prereq": [
+                    "ECE 411",
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "M 427L"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "esre_core",
+                    "esre_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 368L",
+                "name": "Power Systems Apparatus & Lab",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 369"
+                ],
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "esre_core",
+                    "esre_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 369",
+                "name": "Power Systems Engineering",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 368L/468L"
+                ],
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "esre_core",
+                    "esre_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 462L",
+                "name": "Power Electronics Laboratory",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [
+                    "ECE 368L/468L"
+                ],
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "esre_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 362K",
+                "name": "Introduction to Automatic Control",
+                "prereq": [
+                    "Upper Division Standing",
+                    "ECE 313",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Energy Systems and Renewable Energy",
+                    "Software Engineering and Design",
+                    "esre_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 339",
+                "name": "Solid-State Electronic Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 325"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 339S",
+                "name": "Solar Energy Conversion Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 362M",
+                "name": "Power Electronics II",
+                "prereq": [
+                    "ECE 462L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy"
+                ]
+            },
+            {
+                "class": "ECE 362Q",
+                "name": "Power Quality and Harmonics",
+                "prereq": [
+                    "ECE 368L/468L",
+                    "ECE 369"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Data Analytics: Power Systems",
+                "prereq": [
+                    "M 340L",
+                    "ECE 351K",
+                    "ECE 368L/468L or ECE 369"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Connected Autonomous Electric Vehicles",
+                "prereq": [
+                    "Junior or Senior Standing"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Power Semiconductor Devices",
+                "prereq": [
+                    "ECE 339"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Power Management Integrated Circuits",
+                "prereq": [
+                    "ECE 312 or ECE 313",
+                    "ECE 462L or ECE 338L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 468L/368L",
+                "name": "Power Systems Apparatus and Laboratory",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy"
+                ]
+            },
+            {
+                "class": "ME 337C",
+                "name": "Introduction to Nuclear Power Systems",
+                "prereq": [
+                    "ME 318M or ME 218",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Fields, Waves, and Electromagnetic Systems",
+        "core_classes": [
+            {
+                "class": "M 427L",
+                "name": "Advanced Calculus for Applications II",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "fwes_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 325",
+                "name": "Electromagnetic Engineering",
+                "prereq": [
+                    "ECE 411",
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "M 427L"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "fwes_core",
+                    "fwes_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 339",
+                "name": "Solid-State Electronic Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 325"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "fwes_core",
+                    "fwes_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 438",
+                "name": "Fundamentals of Electronic Circuits I Laboratory",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [
+                    "ECE 462L",
+                    "ECE 368L/468L"
+                ],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "fwes_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 325K",
+                "name": "Antennas and Wireless Propagation",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 363M"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "fwes_required_elective"
+                ]
+            },
+            {
+                "class": "ECE 363M",
+                "name": "Microwave and Radio Frequency Engineering",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 325K"
+                ],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "fwes_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 334K",
+                "name": "Quantum Theory of Engineering Materials",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 347",
+                "name": "Modern Optics",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 348",
+                "name": "Laser and Optical Engineering",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 361R",
+                "name": "Radio Frequency Circuit Design",
+                "prereq": [
+                    "ECE 325",
+                    "ECE 438"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 363N",
+                "name": "Engineering Acoustics",
+                "prereq": [
+                    "M 427J or M 427K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 369",
+                "name": "Power Systems Engineering",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Optical Communications",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Magnetic Materials and Devices",
+                "prereq": [
+                    "ECE 325",
+                    "M 427L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Nanoelectronics and Nanotechnology",
+        "core_classes": [
+            {
+                "class": "M 427L",
+                "name": "Advanced Calculus for Applications II",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "nano_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 325",
+                "name": "Electromagnetic Engineering",
+                "prereq": [
+                    "ECE 411",
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "M 427L"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "nano_core",
+                    "nano_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 339",
+                "name": "Solid-State Electronic Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 325"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology",
+                    "nano_core",
+                    "nano_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 440",
+                "name": "Integrated Circuits Nanomanufacturing Techniques",
+                "prereq": [
+                    "M 427J",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Nanoelectronics and Nanotechnology",
+                    "nano_core_lab"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 334K",
+                "name": "Quantum Theory of Engineering Materials",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 339S",
+                "name": "Solar Energy Conversion Devices",
+                "prereq": [
+                    "M 427J or M 427K",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Energy Systems and Renewable Energy",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 340P",
+                "name": "High-Throughput Nanopatterning",
+                "prereq": [
+                    "ECE 411",
+                    "ECE 339",
+                    "M 427J or M 427K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 347",
+                "name": "Modern Optics",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 348",
+                "name": "Laser and Optical Engineering",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Optical Communications",
+                "prereq": [
+                    "ECE 325"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Intro to Quantum Information Science: Honors",
+                "prereq": [
+                    "ECE 312 or ECE 313",
+                    "M 340L",
+                    "ECE 360C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Intro to Quantum Information Science II: Honors",
+                "prereq": [
+                    "ECE 379K Intro to Quantum Information Science: Honors"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Magnetic Materials and Devices",
+                "prereq": [
+                    "ECE 325",
+                    "M 427L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Power Semiconductor Devices",
+                "prereq": [
+                    "ECE 339"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 438",
+                "name": "Fundamentals of Electronic Circuits I Laboratory",
+                "prereq": [
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Electronics and Integrated Circuits",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 460R",
+                "name": "Introduction to VLSI Design",
+                "prereq": [
+                    "ECE 316",
+                    "ECE 411"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Computer Architecture and Embedded Systems",
+        "core_classes": [
+            {
+                "class": "M 325K",
+                "name": "Discrete Mathematics",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "caes_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 316",
+                "name": "Digital Logic Design",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "caes_core",
+                    "caes_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 460N",
+                "name": "Computer Architecture",
+                "prereq": [
+                    "ECE 306",
+                    "ECE 312",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "caes_core",
+                    "caes_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 445L",
+                "name": "Embedded Systems Design Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K",
+                    "ECE 411"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "caes_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 360C",
+                "name": "Algorithms",
+                "prereq": [
+                    "ECE 312",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "caes_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 360G/379K",
+                "name": "Programming Paradigms",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C or ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 360P",
+                "name": "Concurrent and Distributed Systems",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361C",
+                "name": "Multicore Computing",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361E",
+                "name": "Machine Learning / Data Analytics for Edge AI",
+                "prereq": [
+                    "ECE 460J or CS 342"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing"
+                ]
+            },
+            {
+                "class": "ECE 361G",
+                "name": "Engineering Program Analysis",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C or ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361N",
+                "name": "Information Security & Privacy",
+                "prereq": [
+                    "ECE 312"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 362K",
+                "name": "Introduction to Automatic Control",
+                "prereq": [
+                    "Upper Division Standing",
+                    "ECE 313",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Energy Systems and Renewable Energy",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 372N",
+                "name": "Telecommunication Networks",
+                "prereq": [
+                    "M 340L",
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "ASIC Design Lab I",
+                "prereq": [
+                    "ECE 460R"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "ASIC Design Lab II",
+                "prereq": [
+                    "ECE 379K ASIC Design Lab I"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Computer Security Fundamentals",
+                "prereq": [
+                    "ECE 312",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Enterprise Network Security",
+                "prereq": [
+                    "ECE 312 or ECE 313"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Multithreading Programming / Architecture / Tools",
+                "prereq": [
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 379K",
+                "name": "Network Security and Privacy",
+                "prereq": [
+                    "CS 439"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Energy Systems and Renewable Energy",
+                    "Fields, Waves, and Electromagnetic Systems",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 422C",
+                "name": "Software Design and Implementation II",
+                "prereq": [
+                    "ECE 312 or 312H"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 445M",
+                "name": "Embedded and Real-Time Systems Laboratory",
+                "prereq": [
+                    "ECE 306",
+                    "ECE 312",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems"
+                ]
+            },
+            {
+                "class": "ECE 445S",
+                "name": "Real-Time Digital Signal Processing Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K"
+                ],
+                "coreq": [
+                    "ECE 333T",
+                    "ECE 351K"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460J",
+                "name": "Data Science Laboratory",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460M",
+                "name": "Digital Systems Design Using HDL",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 316",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460R",
+                "name": "Introduction to VLSI Design",
+                "prereq": [
+                    "ECE 316",
+                    "ECE 411"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Nanoelectronics and Nanotechnology"
+                ]
+            },
+            {
+                "class": "ECE 461S",
+                "name": "Operating Systems",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 319K",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461T/479K",
+                "name": "Compilers",
+                "prereq": [
+                    "ECE 306",
+                    "ECE 312"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Data Science and Information Processing",
+        "core_classes": [
+            {
+                "class": "M 325K",
+                "name": "Discrete Mathematics",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "dsp_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 461P",
+                "name": "Data Science Principles",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "dsp_core",
+                    "dsp_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 360C",
+                "name": "Algorithms",
+                "prereq": [
+                    "ECE 312",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "dsp_core",
+                    "dsp_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 460J",
+                "name": "Data Science Laboratory",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "dsp_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 351M",
+                "name": "Digital Signal Processing",
+                "prereq": [
+                    "ECE 313"
+                ],
+                "coreq": [
+                    "ECE 351K"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "dsp_required_elective"
+                ]
+            },
+            {
+                "class": "ECE 316",
+                "name": "Digital Logic Design",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [
+                    "ECE 445S",
+                    "ECE 471C"
+                ],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "dsp_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 360G/379K",
+                "name": "Programming Paradigms",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C or ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 360P",
+                "name": "Concurrent and Distributed Systems",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361C",
+                "name": "Multicore Computing",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361E",
+                "name": "Machine Learning / Data Analytics for Edge AI",
+                "prereq": [
+                    "ECE 460J or CS 342"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing"
+                ]
+            },
+            {
+                "class": "ECE 361N",
+                "name": "Information Security & Privacy",
+                "prereq": [
+                    "ECE 312"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 362K",
+                "name": "Introduction to Automatic Control",
+                "prereq": [
+                    "Upper Division Standing",
+                    "ECE 313",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Energy Systems and Renewable Energy",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 371R/371Q",
+                "name": "Digital Image Processing",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Data Science and Information Processing"
+                ]
+            },
+            {
+                "class": "ECE 372N",
+                "name": "Telecommunication Networks",
+                "prereq": [
+                    "M 340L",
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 374N",
+                "name": "Neural Engineering",
+                "prereq": [
+                    "ECE 351M or ECE 445S",
+                    "ECE 460J or ECE 461P"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing"
+                ]
+            },
+            {
+                "class": "ECE 422C",
+                "name": "Software Design & Implementation II",
+                "prereq": [
+                    "ECE 312 or 312H"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 445S",
+                "name": "Real-Time Digital Signal Processing Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K"
+                ],
+                "coreq": [
+                    "ECE 333T",
+                    "ECE 351K"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461L",
+                "name": "Software Engineering and Design Laboratory",
+                "prereq": [
+                    "ECE 422C",
+                    "M 325K"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 471C",
+                "name": "Wireless Communications Laboratory",
+                "prereq": [
+                    "ECE 445S",
+                    "ECE 351M",
+                    "ECE 360K"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "Software Engineering and Design",
+        "core_classes": [
+            {
+                "class": "M 325K",
+                "name": "Discrete Mathematics",
+                "prereq": [
+                    "M 408D",
+                    "M 408L",
+                    "M 408S"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "swe_advanced_math"
+                ]
+            },
+            {
+                "class": "ECE 422C",
+                "name": "Software Design and Implementation II",
+                "prereq": [
+                    "ECE 312 or 312H"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "swe_core",
+                    "swe_core_pool1"
+                ]
+            },
+            {
+                "class": "ECE 360C",
+                "name": "Algorithms",
+                "prereq": [
+                    "ECE 312",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "swe_core",
+                    "swe_core_pool2"
+                ]
+            },
+            {
+                "class": "ECE 461L",
+                "name": "Software Engineering and Design Laboratory",
+                "prereq": [
+                    "ECE 422C",
+                    "M 325K"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "swe_core_lab"
+                ]
+            },
+            {
+                "class": "ECE 316",
+                "name": "Digital Logic Design",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design",
+                    "swe_required_elective"
+                ]
+            }
+        ],
+        "additional_electives": [
+            {
+                "class": "ECE 360G/379K",
+                "name": "Programming Paradigms",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C or ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 360P",
+                "name": "Concurrent and Distributed Systems",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361C",
+                "name": "Multicore Computing",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361G",
+                "name": "Engineering Program Analysis",
+                "prereq": [
+                    "ECE 360C",
+                    "ECE 422C or ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361N",
+                "name": "Information Security & Privacy",
+                "prereq": [
+                    "ECE 312"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 361S",
+                "name": "Software Testing",
+                "prereq": [
+                    "ECE 422C",
+                    "ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 362K",
+                "name": "Introduction to Automatic Control",
+                "prereq": [
+                    "Upper Division Standing",
+                    "ECE 313",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Energy Systems and Renewable Energy",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 371Q",
+                "name": "Digital Image and Video Processing",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 372N",
+                "name": "Telecommunication Networks",
+                "prereq": [
+                    "M 340L",
+                    "ECE 313",
+                    "ECE 351K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 445S",
+                "name": "Real-Time Digital Signal Processing Laboratory",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 313",
+                    "ECE 319K"
+                ],
+                "coreq": [
+                    "ECE 333T",
+                    "ECE 351K"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460J",
+                "name": "Data Science Laboratory",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [
+                    "ECE 333T"
+                ],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Computer Architecture and Embedded Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 460M",
+                "name": "Digital Systems Design Using HDL",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 316",
+                    "ECE 319K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Electronics and Integrated Circuits",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461P",
+                "name": "Data Science Principles",
+                "prereq": [
+                    "ECE 313",
+                    "ECE 351K",
+                    "M 340L"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Communication, Signal Processing, Networks and Systems",
+                    "Data Science and Information Processing",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461S",
+                "name": "Operating Systems",
+                "prereq": [
+                    "ECE 312",
+                    "ECE 319K",
+                    "M 325K"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 461T/479K",
+                "name": "Compilers",
+                "prereq": [
+                    "ECE 306",
+                    "ECE 312"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Computer Architecture and Embedded Systems",
+                    "Software Engineering and Design"
+                ]
+            },
+            {
+                "class": "ECE 462/361S",
+                "name": "Software Testing and Program Analysis",
+                "prereq": [
+                    "ECE 422C",
+                    "ECE 461L"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "tag": [
+                    "Software Engineering and Design"
+                ]
+            }
+        ]
+    },
+    {
+        "section": "General",
+        "core_classes": [
+            {
+                "class": "M 408C",
+                "name": "Differential & Integral Calculus",
+                "prereq": [],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "M 408D",
+                "name": "Sequences, Series & Multivariable Calculus",
+                "prereq": [
+                    "M 408C"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "M 427J",
+                "name": "Differential Equations with Linear Algebra",
+                "prereq": [
+                    "M 408D"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": false,
+                "alternatives": [
+                    "M 427K"
+                ],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "M 340L",
+                "name": "Matrices and Matrix Calculations",
+                "prereq": [
+                    "M 408D"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "PHY 303K",
+                "name": "Engineering Physics I",
+                "prereq": [
+                    "M 408C"
+                ],
+                "coreq": [
+                    "PHY 105M"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "PHY 105M",
+                "name": "Lab for PHY 303K",
+                "prereq": [],
+                "coreq": [
+                    "PHY 303K"
+                ],
+                "credit_hours": 1,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "PHY 303L",
+                "name": "Engineering Physics II",
+                "prereq": [
+                    "PHY 303K",
+                    "M 408C",
+                    "PHY 105M"
+                ],
+                "coreq": [
+                    "M 408D",
+                    "PHY 105N"
+                ],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "PHY 105N",
+                "name": "Lab for PHY 303L",
+                "prereq": [],
+                "coreq": [
+                    "PHY 303L"
+                ],
+                "credit_hours": 1,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 302",
+                "name": "Introduction to Electrical Engineering",
+                "prereq": [],
+                "coreq": [
+                    "M 408D"
+                ],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 306",
+                "name": "Introduction to Computing",
+                "prereq": [],
+                "coreq": [
+                    "M 408C"
+                ],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 319",
+                "name": "Introduction to Embedded Systems",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [
+                    "ECE 312"
+                ],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 312",
+                "name": "Software Design & Implementation I",
+                "prereq": [
+                    "ECE 306"
+                ],
+                "coreq": [
+                    "ECE 319"
+                ],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 411",
+                "name": "Circuit Theory",
+                "prereq": [
+                    "ECE 302H",
+                    "PHY 303K",
+                    "PHY 105M"
+                ],
+                "coreq": [
+                    "M 427L",
+                    "PHY 303L",
+                    "PHY 105N"
+                ],
+                "credit_hours": 4,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 313",
+                "name": "Linear Systems and Signals",
+                "prereq": [
+                    "ECE 302",
+                    "M 427J"
+                ],
+                "coreq": [
+                    "M 340L"
+                ],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 351",
+                "name": "Probability and Random Processes",
+                "prereq": [
+                    "M 427J"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 333T",
+                "name": "Engineering Communications",
+                "prereq": [
+                    "RHE 306",
+                    "ECE319K"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 364D",
+                "name": "Intro to Engineering Design",
+                "prereq": [
+                    "ECE 333T"
+                ],
+                "coreq": [],
+                "credit_hours": 3,
+                "honors": false,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            },
+            {
+                "class": "ECE 464H",
+                "name": "Honors Senior Design Project",
+                "prereq": [
+                    "ECE 364D"
+                ],
+                "coreq": [],
+                "credit_hours": 4,
+                "honors": true,
+                "alternatives": [],
+                "tag": [
+                    "General"
+                ]
+            }
+        ]
+    }
+]
